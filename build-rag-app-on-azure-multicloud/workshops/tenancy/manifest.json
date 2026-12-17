@@ -1,0 +1,78 @@
+{
+    "workshoptitle": "Build a RAG App in 90 Minutes - Oracle AI Vector Search Meets Your Favorite LLM",
+    "help": "livelabs-help-db_us@oracle.com",
+    "tutorials": [
+        {
+            "title": "Overview",
+            "description": "Workshop overview",
+            "type": "livelabs",
+            "filename": "../../overview/overview.md"
+        },
+        {
+            "title": "Introduction",
+            "description": "Architecture and workshop components",
+            "type": "livelabs",
+            "filename": "../../introduction/introduction.md"
+        },
+        {
+            "title": "Azure Regular Account",
+            "description": "Access or prepare the Azure account",
+            "type": "livelabs",
+            "filename": "../../getting-started-tenancy/getting-started-tenancy.md"
+        },
+        {
+            "title": "Verify Lab Environment",
+            "description": "Verify the workshop resources",
+            "type": "livelabs",
+            "filename": "../../verify-lab-environment-tenancy/verify-lab-environment-tenancy.md"
+        },
+        {
+            "title": "Oracle Autonomous AI Database",
+            "description": "Use the Azure portal path",
+            "type": "livelabs",
+            "filename": "../../oracle-autonomous-ai-database-console-tenancy/oracle-autonomous-ai-database-console-tenancy.md"
+        },
+        {
+            "title": "Azure Machine Learning Studio",
+            "description": "Prepare the notebook environment",
+            "type": "livelabs",
+            "filename": "../../azure-machine-learning-studio-tenancy/azure-machine-learning-studio-tenancy.md"
+        },
+        {
+            "title": "Sample Data",
+            "description": "Load or verify the product catalog",
+            "type": "livelabs",
+            "filename": "../../sample-data-tenancy/sample-data-tenancy.md"
+        },
+        {
+            "title": "Generate Vector Embedding",
+            "description": "Generate product-title vectors",
+            "type": "livelabs",
+            "filename": "../../generate-vector-embedding-tenancy/generate-vector-embedding-tenancy.md"
+        },
+        {
+            "title": "Perform Semantic Search",
+            "description": "Search products by semantic similarity",
+            "type": "livelabs",
+            "filename": "../../perform-semantic-search-tenancy/perform-semantic-search-tenancy.md"
+        },
+        {
+            "title": "Deploy a RAG Application",
+            "description": "Run and test the retail assistant",
+            "type": "livelabs",
+            "filename": "../../deploy-a-rag-application-tenancy/deploy-a-rag-application-tenancy.md"
+        },
+        {
+            "title": "Environment Cleanup",
+            "description": "Review resources to remove",
+            "type": "livelabs",
+            "filename": "../../environment-cleanup-tenancy/environment-cleanup-tenancy.md"
+        },
+        {
+            "title": "Congratulations",
+            "description": "Review workshop outcomes",
+            "type": "livelabs",
+            "filename": "../../conclusion-tenancy/conclusion-tenancy.md"
+        }
+    ]
+}
